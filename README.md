@@ -1,4 +1,14 @@
 ## Hi there 👋
+i'm Lorenzo, an aspiring full-stack developer, and a student at National University.
+
+if an idea comes to mind, i visualize, daft, and optimize.
+
+Languages: JavaScript, SQL, HTML, Java, Python, Typescript
+
+Tools: Visual Studio Code, Apache NetBeans, Adobe Photoshop, Krita, ClipStudio Paint, Blender
+
+Repos incoming watchout!....
+
 
 <!--
 **EzionOX/EzionOX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
